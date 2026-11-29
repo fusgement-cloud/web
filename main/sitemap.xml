@@ -5,261 +5,253 @@
   <!-- ES: Inicio -->
   <url>
     <loc>https://fusgement.com/es/index.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/index.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/index.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/index.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
   </url>
 
   <!-- ES: Dirección de proyectos -->
   <url>
     <loc>https://fusgement.com/es/direccion-de-proyectos.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/direccion-de-proyectos.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/projectmanagement.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/direccion-de-proyectos.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
   </url>
 
   <!-- ES: Ingeniería eléctrica -->
   <url>
     <loc>https://fusgement.com/es/ingenieria-electrica.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/ingenieria-electrica.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/electrical.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/ingenieria-electrica.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
   </url>
 
   <!-- ES: Ingeniería -->
   <url>
     <loc>https://fusgement.com/es/ingenieria.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/ingenieria.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/engineering.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/ingenieria.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
   </url>
 
   <!-- ES: Otros servicios -->
   <url>
     <loc>https://fusgement.com/es/otros-servicios.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/otros-servicios.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/otherservices.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/otros-servicios.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
 
   <!-- ES: Quiénes somos -->
   <url>
     <loc>https://fusgement.com/es/quienes-somos.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/quienes-somos.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/aboutus.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/quienes-somos.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
 
   <!-- ES: Clientes -->
   <url>
     <loc>https://fusgement.com/es/clientes.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/clientes.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/customers.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/clientes.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
 
   <!-- ES: Contacto -->
   <url>
     <loc>https://fusgement.com/es/contacto.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/contacto.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/contacto.html"/>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
   </url>
 
   <!-- ES: Careers -->
   <url>
     <loc>https://fusgement.com/es/careers.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/careers.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/careers.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/careers.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
   </url>
 
   <!-- EN: Home -->
   <url>
     <loc>https://fusgement.com/en/index.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/index.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/index.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/index.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
   </url>
 
   <!-- EN: Project management -->
   <url>
     <loc>https://fusgement.com/en/projectmanagement.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/projectmanagement.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/direccion-de-proyectos.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/direccion-de-proyectos.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
   </url>
 
   <!-- EN: Electrical engineering -->
   <url>
     <loc>https://fusgement.com/en/electrical.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/electrical.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/ingenieria-electrica.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/ingenieria-electrica.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
   </url>
 
   <!-- EN: Engineering -->
   <url>
     <loc>https://fusgement.com/en/engineering.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/engineering.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/ingenieria.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/ingenieria.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
   </url>
 
   <!-- EN: Other services -->
   <url>
     <loc>https://fusgement.com/en/otherservices.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/otherservices.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/otros-servicios.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/otros-servicios.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
 
   <!-- EN: About us -->
   <url>
     <loc>https://fusgement.com/en/aboutus.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/aboutus.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/quienes-somos.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/quienes-somos.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
 
   <!-- EN: Customers -->
   <url>
     <loc>https://fusgement.com/en/customers.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/customers.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/clientes.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/clientes.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
 
   <!-- EN: Contact -->
   <url>
     <loc>https://fusgement.com/en/contact.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/contacto.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/contacto.html"/>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
   </url>
 
   <!-- EN: Careers -->
   <url>
     <loc>https://fusgement.com/en/careers.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/careers.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/careers.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/careers.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
   </url>
 
   <!-- Blog: índice ES -->
   <url>
     <loc>https://fusgement.com/es/blog/</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/blog/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
   </url>
 
   <!-- Blog: índice EN -->
   <url>
     <loc>https://fusgement.com/en/blog/</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/blog/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
   </url>
 
   <!-- Blog: What is PMO (EN) -->
   <url>
     <loc>https://fusgement.com/en/blog/what-is-pmo.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/blog/what-is-pmo.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/blog/que-es-la-pmo.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/blog/que-es-la-pmo.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
   </url>
 
   <!-- Blog: ¿Qué es la PMO? (ES) -->
   <url>
     <loc>https://fusgement.com/es/blog/que-es-la-pmo.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/blog/que-es-la-pmo.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/blog/what-is-pmo.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/blog/que-es-la-pmo.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
   </url>
 
   <!-- Blog: Interview Alberto Trujillo (EN) -->
   <url>
     <loc>https://fusgement.com/en/blog/interview-alberto-trujillo.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/blog/interview-alberto-trujillo.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/blog/entrevista-alberto-trujillo.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/blog/entrevista-alberto-trujillo.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
   </url>
 
   <!-- Blog: Entrevista Alberto Trujillo (ES) -->
   <url>
     <loc>https://fusgement.com/es/blog/entrevista-alberto-trujillo.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/blog/entrevista-alberto-trujillo.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/blog/interview-alberto-trujillo.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/blog/entrevista-alberto-trujillo.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+  </url>
+
+  <!-- Blog: Top 5 Electrical Engineering Companies in the Basque Country (EN) -->
+  <url>
+    <loc>https://fusgement.com/en/blog/top-5-electrical-engineering-companies-basque-country.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/blog/top-5-electrical-engineering-companies-basque-country.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/blog/top-5-empresas-ingenieria-electrica-pais-vasco.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/blog/top-5-empresas-ingenieria-electrica-pais-vasco.html"/>
+  </url>
+
+  <!-- Blog: Top 5 Empresas Ingeniería Eléctrica País Vasco (ES) -->
+  <url>
+    <loc>https://fusgement.com/es/blog/top-5-empresas-ingenieria-electrica-pais-vasco.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/blog/top-5-empresas-ingenieria-electrica-pais-vasco.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/blog/top-5-electrical-engineering-companies-basque-country.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/blog/top-5-empresas-ingenieria-electrica-pais-vasco.html"/>
   </url>
 
   <!-- Use cases: ES -->
   <url>
     <loc>https://fusgement.com/es/casos-de-uso.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/casos-de-uso.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/use-cases.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/casos-de-uso.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
   </url>
 
   <!-- Use cases: EN -->
   <url>
     <loc>https://fusgement.com/en/use-cases.html</loc>
+    <lastmod>2026-03-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fusgement.com/en/use-cases.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fusgement.com/es/casos-de-uso.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fusgement.com/es/casos-de-uso.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
   </url>
 
 </urlset>

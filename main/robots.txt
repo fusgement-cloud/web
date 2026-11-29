@@ -1,9 +1,10 @@
 User-agent: *
 Allow: /
 
-# No indexar la carpeta SSL (certificados, no es contenido web)
+# Bloqueo de paneles y carpetas sensibles
 Disallow: /ssl/
 Disallow: /admin/
-Disallow: /_posts/
 
+
+# Mapa del sitio
 Sitemap: https://fusgement.com/sitemap.xml
